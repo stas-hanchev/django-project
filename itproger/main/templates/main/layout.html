@@ -1,12 +1,30 @@
+{% load static %}
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{% block title %} {% endblock %}</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link rel="stylesheet" href="{% static 'main/css/main.css' %}">
 </head>
 <body>
-    {% block content %}
-    {% endblock %}
+    <aside>
+        <div class="logo-container">
+            <img src="{% static 'main/img/code.png' %}" alt="Logo">
+            <p class="logo">Django Project</p>
+        </div>
+        <h3>Навігація</h3>
+        <ul>
+            <li><a href="{% url 'index' %}"><i class="fa-solid fa-house"></i>Головна</a></li>
+            <li><a href="{% url 'about' %}"><i class="fa-solid fa-user"></i>Про нас</a></li>
+            {# <li><a href="{% url 'contact' %}"><i class="fa-solid fa-phone"></i>Контакти</a></li> #}
+        </ul>
+    </aside>
+    <main>
+        {% block content %}
+        {% endblock %}
+    </main>
 </body>
 </html>
