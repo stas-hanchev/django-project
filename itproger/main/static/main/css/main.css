@@ -7,8 +7,11 @@ aside {
     background-color: #1c1c1c;
     color: #fff;
     padding: 2.5%;
-    float: left;
+    position: fixed;
+    top: 0;
+    left: 0;
     height: 100vh;
+    overflow-y: auto;
     border-right: 1px solid #444;
 }
 
@@ -69,8 +72,12 @@ ol, ul {
     padding-left: 0.75rem;
 }
 
+main {
+    margin-left: 20%;
+}
+
 main .features {
-    width: 75%;
+    width: 100%;
     float: left;
     color: #fff;
     margin-top: 100px;
@@ -84,4 +91,10 @@ main .features h1 {
 main .features p {
     max-width: 500px;
     margin: 20px auto;
+}
+
+.alert-info {
+    width: 500px;
+    margin: 20px auto;
+    text-align: left;
 }
