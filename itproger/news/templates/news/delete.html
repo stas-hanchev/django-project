@@ -1,0 +1,15 @@
+{% extends 'main/layout.html' %}
+
+{% block title %}Видалити новину{% endblock %}
+
+{% block content %}
+    <div class="features">
+        <h1>Видалити новину</h1>
+        <form method="post">
+            {% csrf_token %}
+            <p>Ви впевнені, що хочете видалити новину "{{ news.title }}"?</p>
+            <button type="submit" class="btn btn-danger">Видалити</button>
+            <a href="{% url 'news_home' %}" class="btn btn-secondary">Скасувати</a>
+        </form>
+    </div>
+{% endblock %}
