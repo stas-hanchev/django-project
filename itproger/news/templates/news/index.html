@@ -10,6 +10,7 @@
                 <h3>{{ item.title }}</h3>
                 <p>{{ item.announcement }}</p>
                 <p><small>{{ item.date }}</small></p>
+                <a href="{% url 'news_detail' item.pk %}" class="btn btn-primary">Детальніше</a>
             </div>
         {% empty %}
             <p>Новини відсутні.</p>

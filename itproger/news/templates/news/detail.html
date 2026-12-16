@@ -1,0 +1,11 @@
+{% extends 'main/layout.html' %}
+
+{% block title %}{{ news.title }}{% endblock %}
+
+{% block content %}
+    <div class="features">
+        <h1>{{ news.title }}</h1>
+        <p>{{ news.date }}</p>
+        <p>{{ news.content }}</p>
+    </div>
+{% endblock %}
