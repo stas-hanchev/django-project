@@ -58,7 +58,7 @@ aside ul li a {
     transform-origin: left center;
 }
 
-aside ul li a:hover, aside ul li a:focus {
+aside ul li .nav-link:hover, aside ul li .nav-link:focus {
     color: #007bff;
     text-decoration: none;
     transform: scale(1.1);
@@ -95,6 +95,12 @@ main .features p {
 
 .alert-info {
     width: 500px;
+    margin: 20px auto;
+    text-align: left;
+}
+
+form {
+    width: 500px !important;
     margin: 20px auto;
     text-align: left;
 }
